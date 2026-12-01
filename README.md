@@ -1,36 +1,75 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portfólio — Bruno Lucas
 
-## Getting Started
+Portfólio pessoal de Bruno Lucas, Engenheiro de Computação (UFMT) e desenvolvedor full-stack com foco em saúde digital, SaaS multi-tenant e aplicações web escaláveis.
 
-First, run the development server:
+Página única em português, com seções de apresentação, sobre, serviços, habilidades, experiência, projetos e contato.
+
+## Destaques
+
+- Hero com constelação 3D das tecnologias (React Three Fiber) e papéis que se alternam.
+- Seção "Sobre" com cena 3D própria.
+- Projetos em carrossel, com filtro por tecnologia.
+- Animações de entrada com Framer Motion.
+- Conteúdo centralizado em um único arquivo de dados.
+
+## Stack
+
+- [Next.js](https://nextjs.org) 16 (App Router) e React 19
+- TypeScript
+- Tailwind CSS 4
+- Three.js com `@react-three/fiber` e `@react-three/drei`
+- Framer Motion
+- Embla Carousel
+- Radix UI e Lucide Icons
+
+## Como rodar
+
+Requer Node.js 20 ou superior.
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Comando         | O que faz                       |
+| --------------- | ------------------------------- |
+| `npm run dev`   | Servidor de desenvolvimento     |
+| `npm run build` | Build de produção               |
+| `npm run start` | Serve o build de produção       |
+| `npm run lint`  | Verificação com ESLint          |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Como editar o conteúdo
 
-## Learn More
+Textos, links, projetos, experiências e tecnologias ficam em `src/data/portfolio.ts`. Não é preciso mexer nos componentes para atualizar o portfólio.
 
-To learn more about Next.js, take a look at the following resources:
+Arquivos que o site espera em `public/`:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `images/perfil.jpg`: foto de perfil.
+- `cv.pdf`: currículo para download.
+- `images/projects/`: capturas de tela dos projetos, referenciadas no campo `image` de cada projeto.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Estrutura
 
-## Deploy on Vercel
+```
+src/
+  app/          layout, página inicial, ícones e estilos globais
+  components/
+    sections/   seções da página (hero, sobre, projetos, contato...)
+    three/      cenas 3D
+    ui/         componentes de interface reutilizáveis
+    motion/     utilitários de animação
+  data/         conteúdo do portfólio
+  lib/          utilitários
+public/         imagens e arquivos estáticos
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Deploy
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Feito para a [Vercel](https://vercel.com): importe o repositório e o build roda sem configuração extra.
+
+## Contato
+
+- GitHub: [@somentebruno](https://github.com/somentebruno)
+- LinkedIn: [linkedin.com/in/blsf](https://www.linkedin.com/in/blsf/)
