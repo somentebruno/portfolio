@@ -58,15 +58,24 @@ function ProjectCard({
         </ul>
 
         <div className="mt-6 flex items-center justify-between border-t border-white/10 pt-5">
-          <a
-            href={project.codeUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label={`Ver código do projeto ${project.title}`}
-            className="inline-flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
-          >
-            <FaGithub className="size-4" /> Código
-          </a>
+          {project.codeUrl ? (
+            <a
+              href={project.codeUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`Ver código do projeto ${project.title}`}
+              className="inline-flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
+            >
+              <FaGithub className="size-4" /> Código
+            </a>
+          ) : (
+            <span
+              title={project.privateNote}
+              className="inline-flex items-center gap-2 text-sm text-muted-foreground/40 cursor-default select-none"
+            >
+              <FaGithub className="size-4" /> Privado
+            </span>
+          )}
           <a
             href={project.demoUrl}
             target="_blank"

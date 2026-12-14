@@ -256,12 +256,12 @@ export type Experience = {
 export const experiences: Experience[] = [
   {
     company: "Saúde Digital Mato Grosso (SES-MT)",
-    role: "Desenvolvimento Web & Comunicação Digital",
+    role: "Desenvolvedor — Plataforma IntegraSUS de Telessaúde & Saúde Digital",
     period: "Atual",
     current: true,
     description:
-      "Desenvolvimento de plataformas digitais de saúde pública, portais institucionais e ferramentas de comunicação para a Secretaria de Estado de Saúde de Mato Grosso.",
-    stack: ["Next.js", "TypeScript", "Supabase", "Laravel"],
+      "Prestando serviços ao Gabinete do Secretário Adjunto Executivo de Saúde, contribuindo ativamente para a plataforma IntegraSUS de Telessaúde e Saúde Digital. Atuação abrangente: refatoração de código e revisão de fluxos, correção de bugs, propostas de UX/UI, colaboração na implantação do módulo de telerregulador na teleconsultoria, implementação de módulos de importação de pacientes e unidades de saúde, correção de inconsistências de vazamento de permissões entre perfis, implantação de motivo obrigatório ao acessar prontuário, reorganização de campos e validações no cadastro de pacientes, reorganização visual do card de solicitação de teleconsultoria, botões de devolução à fila de telerregulação e redesenho do card de respostas da teleconsultoria com exibição mais clara das interações.",
+    stack: ["PHP", "Laravel", "Vue.js", "PostgreSQL", "Docker"],
   },
   {
     company: "Conselho da Comunidade de Cuiabá",
@@ -299,11 +299,21 @@ export type Project = {
   description: string;
   image: string;
   tags: string[];
-  codeUrl: string;
+  codeUrl?: string;
   demoUrl: string;
+  privateNote?: string;
 };
 
 export const projects: Project[] = [
+  {
+    title: "IntegraSUS — Plataforma de Telessaúde",
+    description:
+      "Plataforma de Telessaúde e Saúde Digital da SES-MT em uso pelos 141 municípios de Mato Grosso, integrando teleconsultoria, telerregulação, telediagnóstico e teleatendimento. Contribuições: implantação do módulo de telerregulador, importação de pacientes e unidades de saúde, correção de vazamento de permissões entre perfis, obrigatoriedade de motivo ao acessar prontuário, reorganização do cadastro de pacientes, redesenho visual do card de teleconsultoria com exibição de interações, botões de devolução à fila de telerregulação, além de refatorações gerais de código e melhorias de UX/UI.",
+    image: "/images/projects/integra-sus-telessaude.png",
+    tags: ["Laravel", "PHP", "Telessaúde", "Saúde Digital"],
+    demoUrl: "https://servicos.saude.mt.gov.br/telessaude/",
+    privateNote: "Código privado — plataforma institucional da SES-MT",
+  },
   {
     title: "Tele Educa SES",
     description:
